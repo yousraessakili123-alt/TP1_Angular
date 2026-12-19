@@ -4,9 +4,9 @@ export interface Produit {
   id: number;
   name: string;
   price: number;
-}
+} 
 
-@Injectable({ providedIn: 'root' })
+@Injectable({ providedIn: 'root' })  // une seul instance (singleton)
 export class Panier {
   private state = signal<Produit[]>([]);
   readonly produits = this.state.asReadonly();
@@ -24,4 +24,7 @@ export class Panier {
   vider() {
     this.state.set([]);
   }
-}
+}   
+
+ 
+

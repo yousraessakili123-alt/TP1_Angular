@@ -11,3 +11,5 @@ import { Panier } from '../panier';
 export class Header {
   panier = inject(Panier);
 }
+
+
